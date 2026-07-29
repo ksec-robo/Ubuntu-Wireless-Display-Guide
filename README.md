@@ -141,8 +141,14 @@ NVIDIA GeForce RTX 5060 Laptop GPU
 
 # Step 7 : Install Weylus
 
+Download the latest `.deb` package from the official GitHub releases:
+
+https://github.com/H-M-H/Weylus/releases
+
+Install it:
+
 ```bash
-sudo apt install weylus
+sudo apt install ./weylus-*.deb
 ```
 
 Launch:
