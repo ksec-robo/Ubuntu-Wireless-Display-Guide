@@ -103,6 +103,14 @@ on-demand
 
 # Step 5 : Verify Intel Renderer
 
+### Install OpenGL Utilities
+
+Install `mesa-utils` to use `glxinfo`:
+
+```bash
+sudo apt install mesa-utils
+```
+
 ```bash
 glxinfo | grep "OpenGL renderer"
 ```
