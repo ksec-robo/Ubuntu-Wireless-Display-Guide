@@ -148,7 +148,7 @@ https://github.com/H-M-H/Weylus/releases
 Install it:
 
 ```bash
-sudo apt install ./weylus-*.deb
+sudo apt install ./Weylus-*.deb
 ```
 
 Launch:
@@ -156,6 +156,7 @@ Launch:
 ```bash
 weylus
 ```
+<img src="https://github.com/ksec-robo/Ubuntu-Wireless-Display-Guide/blob/main/images/launch_weylus.png" width="648" height="504">
 
 ---
 
@@ -235,6 +236,8 @@ Active: active (running)
 weylus
 ```
 
+<img src="https://github.com/ksec-robo/Ubuntu-Wireless-Display-Guide/blob/main/images/start_weylus.png" width="648" height="504">
+
 Configure:
 
 - Enable **Wayland / PipeWire Support**
@@ -245,37 +248,15 @@ Click **Start**.
 
 ---
 
-# Step 12 : Share Desktop
 
-GNOME will display the Screen Sharing dialog.
-
-Select:
-
-```
-Entire Screen
-```
-
-Choose:
-
-```
-Built-in Display
-```
-
-Click:
-
-```
-Share
-```
-
----
-
-# Step 13 : Connect Mobile / Tablet
+# Connect Mobile / Tablet acting as Display 
 
 Find your laptop IP address:
 
 ```bash
 hostname -I
 ```
+or in Weylus application window you can see IP address with port on which streaming can be viewed
 
 Example:
 
@@ -283,15 +264,30 @@ Example:
 192.168.1.40
 ```
 
-Open browser on phone/tablet:
+Open browser on phone/tablet, enter IP with suitable port:
 
 ```
 http://192.168.1.40:1701
 ```
 
+when you hit enter, you will be asked to select option for sharing type Entire Screen on Single Window
+
+<img src="https://github.com/ksec-robo/Ubuntu-Wireless-Display-Guide/blob/main/images/screen_view_options.png" width="648" height="504">
+
+<img src="https://github.com/ksec-robo/Ubuntu-Wireless-Display-Guide/blob/main/images/browser_setting.jpeg" width="" height="">
+Since, we have to not enable input so unchecked all input options in browser for display view when you get pop for input issue ->
+
+  - Enable Mouse
+  - Enable Stylus
+  - Enable Touch
+  - Enable uinput
+
+Make sure to select Pipewire Desktop, to view in Mobile/tablet or any other system browser.
+
+
 ---
 
-# Step 14 : Verify Streaming
+# Verify Streaming
 
 You should now see:
 
