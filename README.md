@@ -59,6 +59,8 @@ Expected output:
 driver : nvidia-driver-595-open (recommended)
 ```
 
+Important: If Secure Boot is enabled, Ubuntu may ask you to enroll a Machine Owner Key (MOK) during NVIDIA driver installation. For development systems, it is recommended to disable Secure Boot in the BIOS before installing the NVIDIA driver to simplify the installation.
+
 Install recommended driver:
 
 ```bash
